@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="100.0" viewBox="0 0 136 100.0" role="img" aria-label="destroyer ship more detailed, length 2">
+  <path d="M 8 50.0 a 30.0 42.0 0 1 0 120 0 a 30.0 42.0 0 1 0 -120 0 z" fill="#2b6cb0" stroke="#0b3a66" stroke-width="4"/>
+  <circle cx="26.0" cy="50.0" r="15.0" fill="#1a4369" stroke="#0b3a66" stroke-width="2"/>
+  <circle cx="38.0" cy="50.0" r="13.2" fill="none" stroke="#ffffff" stroke-width="3"/><circle cx="98.0" cy="50.0" r="13.2" fill="none" stroke="#ffffff" stroke-width="3"/>
+</svg>

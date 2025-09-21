@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="100.0" viewBox="0 0 196 100.0" role="img" aria-label="cruiser ship more detailed, length 3">
+  <path d="M 8 50.0 a 30.0 42.0 0 1 0 180 0 a 30.0 42.0 0 1 0 -180 0 z" fill="#2b6cb0" stroke="#0b3a66" stroke-width="4"/>
+  <rect x="56.0" y="35.0" width="36.0" height="30.0" rx="4" ry="4" fill="#1a4369" stroke="#0b3a66" stroke-width="2"/>
+  <circle cx="38.0" cy="50.0" r="13.2" fill="none" stroke="#ffffff" stroke-width="3"/><circle cx="98.0" cy="50.0" r="13.2" fill="none" stroke="#ffffff" stroke-width="3"/><circle cx="158.0" cy="50.0" r="13.2" fill="none" stroke="#ffffff" stroke-width="3"/>
+</svg>

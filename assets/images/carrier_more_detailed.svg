@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="316" height="100.0" viewBox="0 0 316 100.0" role="img" aria-label="carrier ship more detailed, length 5">
+  <path d="M 8 50.0 a 30.0 42.0 0 1 0 300 0 a 30.0 42.0 0 1 0 -300 0 z" fill="#2b6cb0" stroke="#0b3a66" stroke-width="4"/>
+  <rect x="188" y="14.0" width="36.0" height="72.0" fill="#1a4369" stroke="#0b3a66" stroke-width="2"/><line x1="68" y1="8.0" x2="68" y2="92.0" stroke="#0b3a66" stroke-width="1" opacity="0.5"/><line x1="128" y1="8.0" x2="128" y2="92.0" stroke="#0b3a66" stroke-width="1" opacity="0.5"/><line x1="188" y1="8.0" x2="188" y2="92.0" stroke="#0b3a66" stroke-width="1" opacity="0.5"/><line x1="248" y1="8.0" x2="248" y2="92.0" stroke="#0b3a66" stroke-width="1" opacity="0.5"/>
+  <circle cx="38.0" cy="50.0" r="13.2" fill="none" stroke="#ffffff" stroke-width="3"/><circle cx="98.0" cy="50.0" r="13.2" fill="none" stroke="#ffffff" stroke-width="3"/><circle cx="158.0" cy="50.0" r="13.2" fill="none" stroke="#ffffff" stroke-width="3"/><circle cx="218.0" cy="50.0" r="13.2" fill="none" stroke="#ffffff" stroke-width="3"/><circle cx="278.0" cy="50.0" r="13.2" fill="none" stroke="#ffffff" stroke-width="3"/>
+</svg>
